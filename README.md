@@ -25,3 +25,16 @@ Desarrollar un sistema funcional de traducción automática neuronal del **espa�
 ├── requirements.txt        # Dependencias de Python
 ├── .gitignore              # Exclusión de pesos pesados del modelo y archivos temporales
 └── README.md               # Documentación del proyecto
+
+
+
+### Ejecución rápida en Google Colab (GPU T4)
+Para probar el sistema completo en un entorno limpio de Google Colab (seleccionando *Entorno de ejecución → T4 GPU*):
+
+```bash
+!git clone [https://github.com/AlanGarcia1210/equipo4_traductor_esp-aleman.git](https://github.com/AlanGarcia1210/equipo4_traductor_esp-aleman.git)
+%cd equipo4_traductor_esp-aleman
+!pip install -q -r requirements.txt
+!python src/corpus.py
+!python src/entrenar_modelo.py
+!python src/app.py --share
