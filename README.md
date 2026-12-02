@@ -12,11 +12,6 @@ Proyecto Final Integrador — Tecnologías del Lenguaje Natural y Algoritmos Bio
 ## Objetivo
 Desarrollar un sistema funcional de traducción automática neuronal del **español al alemán** mediante el ajuste fino (*fine-tuning*) del modelo preentrenado **MarianMT** (`Helsinki-NLP/opus-mt-es-de`) sobre el corpus paralelo **Tatoeba (OPUS)**, e integrar una implementación propia del algoritmo bioinspirado **Bacterial Foraging Optimization (BFO)** para optimizar los parámetros de decodificación (`num_beams`, `length_penalty` y `repetition_penalty`) minimizando $f(\theta) = 100 - \text{chrF}_{\text{val}}(\theta)$ exclusivamente sobre el conjunto de validación.
 
-## Enlaces del proyecto
-- **Artículo IEEE en Overleaf (solo lectura):** [Consultar en Overleaf](https://es.overleaf.com/project/6b0e17893cb2c4804b82abe6/share#50496cba9b67cb6f697a504d328716f00cf429d5707b3a35)
-- **Artículo IEEE en PDF:** [`docs/Articulo_IEEE_Equipo4.pdf`](docs/Articulo_IEEE_Equipo4.pdf)
-- **Presentación (12 diapositivas):** [`docs/Presentacion_Equipo4.pptx`](docs/Presentacion_Equipo4.pptx)
-- **Evidencias de experimentación (registros, CSV, tablas y gráficas):** [`experimentos/`](experimentos/)
 ## Estructura del repositorio
 ```text
 ├── docs/                   # Artículo IEEE en PDF y presentación final
