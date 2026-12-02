@@ -1,0 +1,47 @@
+{
+  "modelo_preentrenado": "Helsinki-NLP/opus-mt-es-de",
+  "arquitectura": "marian",
+  "num_parametros": 76048896,
+  "ruta_guardado": "modelos/modelo_base",
+  "semilla": 42,
+  "hiperparametros": {
+    "epocas": 3,
+    "pasos_totales": 300,
+    "batch_size": 16,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "optimizador": "AdamW",
+    "scheduler": "Linear warmup (10%) + decaimiento lineal",
+    "max_length": 128
+  },
+  "mejor_epoca_guardada": 2,
+  "mejor_val_loss": 0.7326,
+  "tiempo_entrenamiento_s": 44.77,
+  "hardware": {
+    "dispositivo": "cuda",
+    "gpu": "Tesla T4",
+    "sistema": "Linux-6.6.159+-x86_64-with-glibc2.39"
+  },
+  "historial_perdida": [
+    {
+      "epoca": 0,
+      "train_loss": null,
+      "val_loss": 0.8516
+    },
+    {
+      "epoca": 1,
+      "train_loss": 0.7765,
+      "val_loss": 0.7342
+    },
+    {
+      "epoca": 2,
+      "train_loss": 0.5853,
+      "val_loss": 0.7326
+    },
+    {
+      "epoca": 3,
+      "train_loss": 0.4974,
+      "val_loss": 0.7349
+    }
+  ]
+}

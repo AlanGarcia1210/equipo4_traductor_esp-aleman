@@ -1,0 +1,22 @@
+{
+  "experimento": "Experimento 1 - Desempeño del modelo base",
+  "configuracion": {
+    "nombre": "Modelo base (decodificación voraz inicial)",
+    "num_beams": 1,
+    "length_penalty": 1.0,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 128,
+    "batch_size_inferencia": 32
+  },
+  "metricas_prueba": {
+    "bleu": 49.5145,
+    "chrf": 68.2523,
+    "sacrebleu_version": "2.6.0",
+    "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+    "num_oraciones": 200
+  },
+  "tiempo_inferencia_s": 1.7651,
+  "hardware": "Tesla T4",
+  "archivo_traducciones": "experimentos/datos_evaluacion/traducciones_base_test.csv"
+}

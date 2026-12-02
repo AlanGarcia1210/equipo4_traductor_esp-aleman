@@ -1,0 +1,58 @@
+{
+  "experimento": "Experimento 3 - Comparación antes y después de optimizar",
+  "hardware": "Tesla T4",
+  "modelo_base": {
+    "config": {
+      "nombre": "Modelo base (decodificación voraz inicial)",
+      "num_beams": 1,
+      "length_penalty": 1.0,
+      "repetition_penalty": 1.0,
+      "max_new_tokens": 128,
+      "batch_size_inferencia": 32
+    },
+    "metricas_prueba": {
+      "bleu": 49.5145,
+      "chrf": 68.2523,
+      "sacrebleu_version": "2.6.0",
+      "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+      "num_oraciones": 200
+    },
+    "tiempo_s": 1.464
+  },
+  "modelo_optimizado": {
+    "config": {
+      "nombre": "Modelo optimizado por BFO (seleccionado en validación)",
+      "num_beams": 2,
+      "length_penalty": 1.8,
+      "repetition_penalty": 1.2358,
+      "max_new_tokens": 128,
+      "batch_size_inferencia": 32,
+      "origen_seleccion": {
+        "ejecucion": 3,
+        "semilla": 2026,
+        "mejor_chrf_validacion": 67.6076,
+        "mejor_objetivo_validacion": 32.3924
+      }
+    },
+    "metricas_prueba": {
+      "bleu": 50.1957,
+      "chrf": 68.9387,
+      "sacrebleu_version": "2.6.0",
+      "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+      "num_oraciones": 200
+    },
+    "tiempo_s": 1.9649
+  },
+  "diferencias_absolutas": {
+    "bleu": 0.6812,
+    "chrf": 0.6864,
+    "tiempo_s": 0.5009
+  },
+  "oraciones_con_cambio_en_prueba": 32,
+  "estadistica_validacion_3_ejecuciones": {
+    "promedio_mejor_chrf": 67.5647,
+    "desviacion_estandar_chrf": 0.0404
+  }
+}

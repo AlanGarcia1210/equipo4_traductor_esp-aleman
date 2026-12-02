@@ -1,0 +1,52 @@
+{
+  "experimento": "Experimento 2 - Optimización bioinspirada con BFO",
+  "limites_busqueda": {
+    "num_beams": [
+      2.0,
+      8.0
+    ],
+    "length_penalty": [
+      0.6,
+      1.8
+    ],
+    "repetition_penalty": [
+      1.0,
+      1.5
+    ]
+  },
+  "parametros_bfo": {
+    "S": 6,
+    "Nc": 3,
+    "Ns": 2,
+    "Nre": 2,
+    "Ned": 2,
+    "Ped": 0.25,
+    "C": 0.18,
+    "d_attract": 0.05,
+    "w_attract": 0.2,
+    "h_repellant": 0.05,
+    "w_repellant": 10.0
+  },
+  "semillas": [
+    42,
+    123,
+    2026
+  ],
+  "chrf_base_validacion": 66.8646,
+  "promedio_mejor_chrf_validacion": 67.5647,
+  "desviacion_estandar_chrf_validacion": 0.0404,
+  "configuracion_seleccionada": {
+    "nombre": "Modelo optimizado por BFO (seleccionado en validación)",
+    "num_beams": 2,
+    "length_penalty": 1.8,
+    "repetition_penalty": 1.2358,
+    "max_new_tokens": 128,
+    "batch_size_inferencia": 32,
+    "origen_seleccion": {
+      "ejecucion": 3,
+      "semilla": 2026,
+      "mejor_chrf_validacion": 67.6076,
+      "mejor_objetivo_validacion": 32.3924
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "nombre": "Modelo base (decodificación voraz inicial)",
+  "num_beams": 1,
+  "length_penalty": 1.0,
+  "repetition_penalty": 1.0,
+  "max_new_tokens": 128,
+  "batch_size_inferencia": 32
+}

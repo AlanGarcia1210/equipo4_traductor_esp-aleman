@@ -1,0 +1,4 @@
+Sistema,BLEU,chrF
+Modelo propio base (MarianMT ajustado),49.5145,68.2523
+Modelo propio optimizado (MarianMT + BFO),50.1957,68.9387
+Traductor externo (Google Translate),53.2465,70.4289

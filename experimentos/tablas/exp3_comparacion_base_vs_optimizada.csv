@@ -1,0 +1,4 @@
+Configuración,BLEU,chrF,Tiempo (s)
+Base,49.5145,68.2523,1.464
+Optimizada (BFO),50.1957,68.9387,1.9649
+Diferencia (Opt - Base),0.6812,0.6864,0.5009

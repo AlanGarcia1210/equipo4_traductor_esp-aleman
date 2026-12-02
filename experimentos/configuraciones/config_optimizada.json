@@ -1,0 +1,14 @@
+{
+  "nombre": "Modelo optimizado por BFO (seleccionado en validación)",
+  "num_beams": 2,
+  "length_penalty": 1.8,
+  "repetition_penalty": 1.2358,
+  "max_new_tokens": 128,
+  "batch_size_inferencia": 32,
+  "origen_seleccion": {
+    "ejecucion": 3,
+    "semilla": 2026,
+    "mejor_chrf_validacion": 67.6076,
+    "mejor_objetivo_validacion": 32.3924
+  }
+}

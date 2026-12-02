@@ -1,0 +1,49 @@
+{
+  "fuente": {
+    "nombre": "Tatoeba (OPUS)",
+    "fuente": "OPUS - The Open Parallel Corpus (https://opus.nlpl.eu/)",
+    "version": "v2026-07-08",
+    "url_descarga": "https://object.pouta.csc.fi/OPUS-Tatoeba/v2026-07-08/moses/de-es.txt.zip",
+    "licencia": "CC-BY 2.0 FR (Tatoeba / OPUS)"
+  },
+  "semilla_division": 42,
+  "reglas_limpieza": [
+    "Normalización Unicode NFC y eliminación de caracteres de control.",
+    "Eliminación de pares vacíos o idénticos en ambos idiomas.",
+    "Filtro de longitud entre 4 y 35 palabras por oración y relación de longitud [0.4, 2.5].",
+    "Eliminación estricta de duplicados y variantes equivalentes (minúsculas, sin acentos ni puntuación) en ES y DE.",
+    "Verificación automática de intersección vacía entre entrenamiento, validación y prueba."
+  ],
+  "conteos": {
+    "originales": 89058,
+    "tras_vacios_e_identicos": 89055,
+    "tras_filtros_longitud": 76084,
+    "tras_deduplicacion_estricta": 65661,
+    "subconjunto_trabajo": 2000,
+    "entrenamiento": 1600,
+    "validacion": 200,
+    "prueba": 200
+  },
+  "cinco_ejemplos_entrenamiento": [
+    {
+      "es": "¿Estarás en casa esta noche?",
+      "de": "Bist du heute Abend zu Hause?"
+    },
+    {
+      "es": "¿De verdad que no lo sabías?",
+      "de": "Wusstest du das wirklich nicht?"
+    },
+    {
+      "es": "Mi madre me enseñó que es de mala educación señalar con el dedo.",
+      "de": "Meine Mutter hat mir beigebracht, dass es unhöflich ist, mit dem Finger zu zeigen."
+    },
+    {
+      "es": "Ella caminaba y hablaba.",
+      "de": "Sie ging und sprach dabei."
+    },
+    {
+      "es": "Un anciano estaba sentado solo en un camino oscuro.",
+      "de": "Ein alter Mann saß allein an einem dunklen Weg."
+    }
+  ]
+}

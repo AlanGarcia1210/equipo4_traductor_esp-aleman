@@ -1,0 +1,4 @@
+Ejecución,Semilla,Mejor chrF en validación,Mejor f(x) en validación,Iteraciones,Duración (s),num_beams,length_penalty,repetition_penalty
+1,42,67.5274,32.4726,12,478.0,5,1.0102,1.3209
+2,123,67.559,32.441,12,578.74,6,0.9821,1.2868
+3,2026,67.6076,32.3924,12,394.7,2,1.8,1.2358
